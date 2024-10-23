@@ -1,4 +1,4 @@
-This page contains an [Excalidraw visualization](www.excalidraw.com) of the proposed architecture of the project created by @ahoecherl
+This page contains an [Excalidraw visualization](https://excalidraw.com) of the proposed architecture of the project created by @ahoecherl
 
 
 ![Proposed_Architecture_Outline](https://github.com/user-attachments/assets/92db8e8c-4bba-4b4a-bc56-86434d11a208)
